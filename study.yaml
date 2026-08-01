@@ -1,7 +1,7 @@
 session_name: study
 windows:
   - window_name: learning-dsa
-    start_directory: ~/study/python/learning-dsa/
+    start_directory: ~/work/learn/learning-dsa/
     layout: main-horizontal
     focus: true
     panes:
@@ -13,7 +13,7 @@ windows:
     options:
       main-pane-height: 67%
   - window_name: learning-asyncio
-    start_directory: ~/study/python/learning-asyncio/
+    start_directory: ~/work/learn/learning-asyncio/
     layout: main-horizontal
     panes:
       - shell_command: pane
@@ -24,7 +24,7 @@ windows:
     options:
       main-pane-height: 67%
   - window_name: learning-ai
-    start_directory: ~/study/python/learning-ai/
+    start_directory: ~/work/learn/learning-ai/
     layout: main-horizontal
     panes:
       - shell_command: pane
@@ -57,7 +57,7 @@ windows:
     options:
       main-pane-height: 67%
   - window_name: learning-ai-tuning
-    start_directory: ~/study/python/learning-ai-tuning/
+    start_directory: ~/work/learn/learning-ai-tuning/
     layout: main-horizontal
     panes:
       - shell_command: pane
@@ -68,7 +68,7 @@ windows:
     options:
       main-pane-height: 67%
   - window_name: learning-litestar
-    start_directory: ~/study/python/learning-litestar/
+    start_directory: ~/work/learn/learning-litestar/
     layout: main-horizontal
     panes:
       - shell_command: pane
@@ -79,7 +79,7 @@ windows:
     options:
       main-pane-height: 67%
   - window_name: learning-fastapi
-    start_directory: ~/study/python/learning-fastapi/
+    start_directory: ~/work/learn/learning-fastapi/
     layout: main-horizontal
     panes:
       - shell_command: pane
@@ -101,7 +101,7 @@ windows:
     options:
       main-pane-height: 67%
   - window_name: learning-pytest-internals
-    start_directory: ~/study/python/learning-pytest-internals/
+    start_directory: ~/work/learn/learning-pytest-internals/
     layout: main-horizontal
     panes:
       - shell_command: pane
@@ -112,7 +112,7 @@ windows:
     options:
       main-pane-height: 67%
   - window_name: learning-notebooks
-    start_directory: ~/study/python/learning-notebooks/
+    start_directory: ~/work/learn/learning-notebooks/
     layout: main-horizontal
     panes:
       - shell_command: pane

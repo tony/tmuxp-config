@@ -1,7 +1,7 @@
 session_name: rust-study
 windows:
   - window_name: learning-rust
-    start_directory: ~/study/rust/learning-rust/
+    start_directory: ~/work/learn/learning-rust/
     layout: main-horizontal
     focus: true
     panes:
@@ -13,7 +13,7 @@ windows:
     options:
       main-pane-height: 67%
   - window_name: learning-rust-python
-    start_directory: ~/study/rust/learning-rust-python/
+    start_directory: ~/work/learn/learning-rust-python/
     layout: main-horizontal
     panes:
       - shell_command: pane
@@ -24,7 +24,7 @@ windows:
     options:
       main-pane-height: 67%
   - window_name: learning-rust-nodejs
-    start_directory: ~/study/rust/learning-rust-nodejs/
+    start_directory: ~/work/learn/learning-rust-nodejs/
     layout: main-horizontal
     panes:
       - shell_command: pane
